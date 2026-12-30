@@ -10,7 +10,7 @@ The FEES-DB is a research dataset comprising video recordings of Fiberoptic Endo
 
 The dataset is intended to support academic and scientific research, education, and technological development within the field of swallowing assessment, particularly in relation to oropharyngeal dysphagia, image and video analysis, and artificial intelligence.
 
-These Terms of Use establish the conditions under which the FEES-DB may be accessed, used, reproduced, and modified.
+These Terms of Use establish the conditions under which the FEES-DB may be accessed, used and reproduced.
 
 ## 2. License Grant
 
